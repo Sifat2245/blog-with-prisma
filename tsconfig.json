@@ -10,5 +10,5 @@
   },
 
   "include": ["src/**/*", "prisma7.config.ts"],
-  "exclude": ["node_modules", "dist", "src/generated"]
+  "exclude": ["node_modules", "dist", "generated/prisma"]
 }
