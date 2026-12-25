@@ -13,6 +13,16 @@ const createPost = async (req: Request, res: Response) => {
   }
 };
 
+const getAllPost = async (_req: Request, res: Response) => {
+  try {
+    const result = await PostService.getAllPost();
+    res.status(200).json(result);
+  } catch {
+    res.status(500).json({ message: "failed to get posts" });
+  }
+};
+
 export const PostController = {
   createPost,
+  getAllPost,
 };

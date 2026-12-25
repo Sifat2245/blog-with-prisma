@@ -11,6 +11,11 @@ const createPost = async (data: Omit<Post, "id" | "createdAt">) => {
 
 };
 
+const getAllPost = async () => {
+  return prisma.post.findMany();
+};
+
 export const PostService = {
   createPost,
+  getAllPost,
 };
